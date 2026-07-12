@@ -2259,11 +2259,11 @@ section {
 
 @media (max-width: 768px) {
     .navbar {
-        height: 60px;
+        height: 90px; /* Aumentado para dar mais espaço à logo no mobile */
     }
     
     .navbar-logo {
-        height: 48px; /* Ajusta a logo no mobile */
+        height: 75px; /* Logo maior no mobile */
     }
     
     .nav-menu, .nav-cta {
@@ -2275,7 +2275,7 @@ section {
     }
     
     .hero {
-        padding-top: 120px;
+        padding-top: 130px; /* Ajustado para a nova altura da navbar no mobile */
         padding-bottom: 50px;
     }
     
