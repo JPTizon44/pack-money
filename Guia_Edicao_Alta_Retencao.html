@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Edição de Alta Retenção - ViralPacks</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root {
+            --color-bg: #0B0F19;
+            --color-card: #0F172A;
+            --color-card-hover: #1E293B;
+            --color-primary: #D4AF37; /* Gold */
+            --color-primary-dark: #AA7C11;
+            --color-primary-light: #F3E5AB;
+            --color-accent: #F59E0B; /* Amber */
+            --color-text-main: #F8FAFC;
+            --color-text-muted: #94A3B8;
+            --color-border: rgba(212, 175, 55, 0.2);
+            --color-border-glow: rgba(212, 175, 55, 0.4);
+            
+            --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            --border-radius: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--color-bg);
+            color: var(--color-text-main);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .guide-container {
+            width: 100%;
+            max-width: 800px;
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--color-border);
+            border-radius: 24px;
+            padding: 3rem 2rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 40px rgba(212, 175, 55, 0.05);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+            position: relative;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid var(--color-border);
+            color: var(--color-primary-light);
+            padding: 0.5rem 1.25rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #FFF 30%, var(--color-primary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .intro-text {
+            color: var(--color-text-muted);
+            font-size: 1.05rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .grid-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .step-card {
+            background-color: var(--color-card);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .step-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--color-primary), var(--color-accent));
+            opacity: 0.7;
+        }
+
+        .step-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--color-border);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.05);
+            background-color: var(--color-card-hover);
+        }
+
+        .step-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .step-icon-box {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid var(--color-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-primary);
+        }
+
+        .step-num {
+            font-size: 0.85rem;
+            color: var(--color-primary);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .step-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #FFF;
+        }
+
+        .step-desc {
+            color: var(--color-text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .tips-list {
+            list-style: none;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 1.25rem;
+            border-radius: 12px;
+            border-left: 3px solid var(--color-accent);
+        }
+
+        .tips-list li {
+            font-size: 0.9rem;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+        }
+
+        .tips-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .tips-list li i {
+            width: 16px;
+            height: 16px;
+            color: var(--color-accent);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .prompt-box {
+            background-color: rgba(0, 0, 0, 0.3);
+            border: 1px dashed var(--color-border);
+            padding: 1rem;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 0.85rem;
+            margin-top: 0.75rem;
+            color: var(--color-primary-light);
+        }
+
+        .footer-banner {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(245, 158, 11, 0.05) 100%);
+            border: 1px solid var(--color-border);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .footer-banner h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #FFF;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-banner p {
+            color: var(--color-text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .badge-success {
+            background-color: var(--color-primary);
+            color: #000;
+            font-size: 0.75rem;
+            font-weight: 800;
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="guide-container">
+        <header>
+            <div class="badge">
+                <i data-lucide="sparkles"></i>
+                <span>Bônus Exclusivo Combo</span>
+            </div>
+            <h1>Guia de Edição de Alta Retenção</h1>
+            <p class="intro-text">
+                O passo a passo estratégico para prender a atenção do público, dominar o algoritmo e faturar sem precisar mostrar o rosto nas redes sociais.
+            </p>
+        </header>
+
+        <div class="grid-steps">
+            <!-- Passo 1 -->
+            <div class="step-card">
+                <div class="step-header">
+                    <div class="step-icon-box">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <div>
+                        <span class="step-num">Passo 01</span>
+                        <h3 class="step-title">O Gancho Perfeito (Primeiros 3 Segundos)</h3>
+                    </div>
+                </div>
+                <p class="step-desc">
+                    Seu vídeo não será distribuído se o público rolar a tela nos primeiros segundos. Você precisa prender a atenção imediatamente usando imagens impactantes e um título intrigante.
+                </p>
+                <ul class="tips-list">
+                    <li><i data-lucide="chevron-right"></i> Comece o vídeo mostrando cenas de jatos, carros de luxo acelerando ou contagem de dinheiro.</li>
+                    <li><i data-lucide="chevron-right"></i> Use um texto forte no topo da tela logo no início.</li>
+                </ul>
+                <div class="prompt-box">
+                    Exemplo de gancho: "Esta regra de 1 minuto vai te poupar 10 anos de pobreza..."
+                </div>
+            </div>
+
+            <!-- Passo 2 -->
+            <div class="step-card">
+                <div class="step-header">
+                    <div class="step-icon-box">
+                        <i data-lucide="languages"></i>
+                    </div>
+                    <div>
+                        <span class="step-num">Passo 02</span>
+                        <h3 class="step-title">Legendas Dinâmicas</h3>
+                    </div>
+                </div>
+                <p class="step-desc">
+                    A maioria das pessoas assiste a vídeos sem áudio. Por isso, legendas rápidas e atraentes mantêm os olhos grudados na tela.
+                </p>
+                <ul class="tips-list">
+                    <li><i data-lucide="chevron-right"></i> Use fontes modernas no CapCut como <strong>Outfit</strong>, <strong>Montserrat Extra Bold</strong> ou <strong>The Bold Font</strong>.</li>
+                    <li><i data-lucide="chevron-right"></i> Destaque palavras chaves importantes (como DINHEIRO, SEGREDO, RICO) em amarelo ouro (#F59E0B).</li>
+                    <li><i data-lucide="chevron-right"></i> Mantenha no máximo 1 a 3 palavras por trecho na tela.</li>
+                </ul>
+            </div>
+
+            <!-- Passo 3 -->
+            <div class="step-card">
+                <div class="step-header">
+                    <div class="step-icon-box">
+                        <i data-lucide="scissors"></i>
+                    </div>
+                    <div>
+                        <span class="step-num">Passo 03</span>
+                        <h3 class="step-title">Ritmo Acelerado (Cortes Rápidos)</h3>
+                    </div>
+                </div>
+                <p class="step-desc">
+                    Evite que o usuário fique entediado cortando as cenas rapidamente. Manter o dinamismo é crucial para a retenção do algoritmo.
+                </p>
+                <ul class="tips-list">
+                    <li><i data-lucide="chevron-right"></i> Corte e mude de vídeo a cada 1.5 a 2.5 segundos.</li>
+                    <li><i data-lucide="chevron-right"></i> Use efeitos de zoom sutil (5% a 10%) nas transições das cenas.</li>
+                    <li><i data-lucide="chevron-right"></i> Sincronize as batidas de trilha sonora com a troca de vídeos.</li>
+                </ul>
+            </div>
+
+            <!-- Passo 4 -->
+            <div class="step-card">
+                <div class="step-header">
+                    <div class="step-icon-box">
+                        <i data-lucide="music-4"></i>
+                    </div>
+                    <div>
+                        <span class="step-num">Passo 04</span>
+                        <h3 class="step-title">Design de Som (Música e SFX)</h3>
+                    </div>
+                </div>
+                <p class="step-desc">
+                    O som complementa os efeitos visuais e ativa as emoções do espectador.
+                </p>
+                <ul class="tips-list">
+                    <li><i data-lucide="chevron-right"></i> Use trilhas sonoras "Phonk" luxuosas ou trilhas cinemáticas inspiradoras em volume moderado (-18dB).</li>
+                    <li><i data-lucide="chevron-right"></i> Adicione efeito "Whoosh" (vento) ao surgir novos textos ou transições.</li>
+                    <li><i data-lucide="chevron-right"></i> Use o som de "Bell Ring" (sino de caixa registradora) ao falar de ganhos ou metas.</li>
+                </ul>
+            </div>
+
+            <!-- Passo 5 -->
+            <div class="step-card">
+                <div class="step-header">
+                    <div class="step-icon-box">
+                        <i data-lucide="sliders"></i>
+                    </div>
+                    <div>
+                        <span class="step-num">Passo 05</span>
+                        <h3 class="step-title">Color Grading de Luxo</h3>
+                    </div>
+                </div>
+                <p class="step-desc">
+                    Aplique ajustes sutis de cor para dar um acabamento brilhante e luxuoso aos vídeos.
+                </p>
+                <ul class="tips-list">
+                    <li><i data-lucide="chevron-right"></i> Contraste: Aumente (+10) para destacar as sombras.</li>
+                    <li><i data-lucide="chevron-right"></i> Nitidez: Ajuste para (+20) para simular alta definição 4K.</li>
+                    <li><i data-lucide="chevron-right"></i> Saturação: Aumente sutilmente nos tons de ouro e luzes de neon.</li>
+                </ul>
+            </div>
+
+            <!-- Passo 6 -->
+            <div class="step-card">
+                <div class="step-header">
+                    <div class="step-icon-box">
+                        <i data-lucide="navigation"></i>
+                    </div>
+                    <div>
+                        <span class="step-num">Passo 06</span>
+                        <h3 class="step-title">Chamada para Ação (CTA)</h3>
+                    </div>
+                </div>
+                <p class="step-desc">
+                    Sempre diga ao seu espectador qual o próximo passo ao final do vídeo nos últimos 3 segundos.
+                </p>
+                <ul class="tips-list">
+                    <li><i data-lucide="chevron-right"></i> "Siga o perfil para alcançar sua liberdade financeira."</li>
+                    <li><i data-lucide="chevron-right"></i> "Salve este post para estudar depois."</li>
+                    <li><i data-lucide="chevron-right"></i> "Acesse o link da minha biografia para começar hoje."</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-banner">
+            <h3 class="badge-success" style="display:inline-block; margin-bottom: 0.75rem;">Consistência é a Chave</h3>
+            <h3>Poste Diariamente</h3>
+            <p>Escolha de 1 a 2 horários fixos no dia e poste com constância. O algoritmo precisa de tempo para identificar seu público.</p>
+            <p style="font-size: 0.8rem; color: var(--color-primary-light); margin-bottom: 0;">&copy; 2026 ViralPacks. Direitos de Uso Liberados.</p>
+        </div>
+    </div>
+
+    <script>
+        // Init Lucide Icons
+        if (window.lucide) {
+            window.lucide.createIcons();
+        }
+    </script>
+</body>
+</html>

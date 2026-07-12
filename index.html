@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViralPacks - Packs de Vídeos Money, Lifestyle & Filmes</title>
+    <!-- Meta tags SEO -->
+    <meta name="description" content="Acesse os melhores packs de vídeos de lifestyle milionário, dinheiro, finanças, cortes de filmes e séries, e fundos de alta conversão. Viralize no TikTok, Instagram e YouTube Shorts.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#" class="logo-link" aria-label="Voltar ao topo">
+                    <img src="./imagens/logo_atualizada.png" alt="ViralPacks Logo" class="logo-img navbar-logo">
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <a href="#packs" class="nav-link">Nossos Packs</a>
+                <a href="#beneficios" class="nav-link">Benefícios</a>
+                <a href="#depoimentos" class="nav-link">Depoimentos</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="#packs" class="btn btn-secondary btn-sm">Garantir Packs</a>
+            </div>
+            <button class="mobile-toggle" aria-label="Abrir Menu" id="mobile-toggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <button class="close-drawer" id="close-drawer">
+            <i data-lucide="x"></i>
+        </button>
+        <nav class="drawer-nav">
+            <a href="#packs" class="drawer-link">Nossos Packs</a>
+            <a href="#beneficios" class="drawer-link">Benefícios</a>
+            <a href="#depoimentos" class="drawer-link">Depoimentos</a>
+            <a href="#faq" class="drawer-link">FAQ</a>
+            <a href="#packs" class="btn btn-primary btn-block drawer-btn">Garantir Packs</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-viral">
+                        <i data-lucide="sparkles"></i>
+                        <span>Viralize no TikTok, Instagram & Shorts</span>
+                    </div>
+                    
+                    <!-- Active viewers counter pill -->
+                    <div class="viewers-counter-pill">
+                        <span class="pulse-dot"></span>
+                        <span>🔥 <strong id="active-viewers-count">147</strong> pessoas assistindo agora</span>
+                    </div>
+                    
+                    <h1 class="hero-title">O Segredo dos Perfis que Faturam Alto <span class="text-gradient">Sem Mostrar o Rosto</span></h1>
+                    <p class="hero-subtitle">
+                        Acesse mais de 3.000 vídeos premium de altíssima qualidade (4K/HD) prontos para postar. Atraia milhares de seguidores, engaje seu público e monetize sua conta rapidamente.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#packs" class="btn btn-primary btn-lg btn-glow">
+                            <span>Quero Viralizar Agora</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#faq" class="btn btn-outline btn-lg">Como funciona?</a>
+                    </div>
+                    
+                    <div class="hero-social-proof">
+                        <div class="avatars">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&fit=crop&q=80" alt="Avatar Cliente 1" class="avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&fit=crop&q=80" alt="Avatar Cliente 2" class="avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&fit=crop&q=80" alt="Avatar Cliente 3" class="avatar">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&fit=crop&q=80" alt="Avatar Cliente 4" class="avatar">
+                        </div>
+                        <div class="proof-text">
+                            <div class="stars">
+                                <i data-lucide="star" class="star-filled"></i>
+                                <i data-lucide="star" class="star-filled"></i>
+                                <i data-lucide="star" class="star-filled"></i>
+                                <i data-lucide="star" class="star-filled"></i>
+                                <i data-lucide="star" class="star-filled"></i>
+                            </div>
+                            <span>Mais de <strong>1,420+ criadores</strong> já estão lucrando</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="mockup-card glass">
+                        <div class="mockup-header">
+                            <div class="dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="mockup-title">viral_lifestyle.mp4</span>
+                        </div>
+                        <div class="mockup-body">
+                            <!-- Visual representation using a beautiful gradient overlay mimicking video editor -->
+                            <div class="video-preview-placeholder">
+                                <div class="play-overlay">
+                                    <div class="play-btn-circle">
+                                        <i data-lucide="play" class="play-icon"></i>
+                                    </div>
+                                </div>
+                                <div class="video-stats">
+                                    <div class="stat-item"><i data-lucide="heart"></i> 142K</div>
+                                    <div class="stat-item"><i data-lucide="message-circle"></i> 1.8K</div>
+                                    <div class="stat-item"><i data-lucide="share-2"></i> 24K</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-bar">
+            <div class="container stats-container">
+                <div class="stat-box">
+                    <h2 class="stat-num">3k+</h2>
+                    <p class="stat-lbl">Vídeos em Alta Resolução</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-box">
+                    <h2 class="stat-num">R$ 20</h2>
+                    <p class="stat-lbl">Preço por Pack Individual</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-box">
+                    <h2 class="stat-num">100%</h2>
+                    <p class="stat-lbl">Livre de Direitos Autorais</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-box">
+                    <h2 class="stat-num">24h</h2>
+                    <p class="stat-lbl">Entrega Imediata após Pix</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Catalog (Packs) -->
+        <section id="packs" class="packs-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Escolha Seus Packs de Vídeos</h2>
+                    <p class="section-subtitle">Acesso vitalício e imediato. Compre individualmente por R$ 20 cada ou economize mais de 80% garantindo o Mega Combo.</p>
+                </div>
+
+                <!-- Combo Promo Box (TOP FEATURED) -->
+                <div class="combo-card-featured glass glow-purple">
+                    <div class="combo-badge">🔥 OFERTA MAIS VENDIDA</div>
+                    <div class="combo-grid">
+                        <div class="combo-info">
+                            <h3 class="combo-title">Mega Combo Premium Money & Lifestyle 2026</h3>
+                            <p class="combo-description">
+                                Garanta acesso completo a todos os 4 packs listados abaixo. São mais de 3.000 vídeos para você alternar nichos, testar diferentes públicos e dominar os algoritmos.
+                            </p>
+                            <ul class="combo-features">
+                                <li><i data-lucide="check-circle-2" class="text-accent"></i> Pack Lifestyle Milionário (003)</li>
+                                <li><i data-lucide="check-circle-2" class="text-accent"></i> Pack +2000 Vídeos Lifestyle Milionário</li>
+                                <li><i data-lucide="check-circle-2" class="text-accent"></i> Pack Cortes de Filmes e Séries</li>
+                                <li><i data-lucide="check-circle-2" class="text-accent"></i> Pack Vídeos de Fundo Lifestyle</li>
+                                <li><i data-lucide="check-circle-2" class="text-accent"></i> <strong>Bônus:</strong> Guia Rápido de Edição de Alta Retenção</li>
+                            </ul>
+                        </div>
+                        <div class="combo-price-action">
+                            <!-- Scarcity Countdown Timer -->
+                            <div class="countdown-container">
+                                <span class="countdown-label"><i data-lucide="zap" class="pulse-icon"></i> Oferta por Tempo Limitado:</span>
+                                <div class="countdown-timer" id="combo-timer">
+                                    <div class="timer-unit"><span id="timer-min">15</span><label>Min</label></div>
+                                    <div class="timer-separator">:</div>
+                                    <div class="timer-unit"><span id="timer-sec">00</span><label>Seg</label></div>
+                                </div>
+                            </div>
+
+                            <div class="price-container">
+                                <span class="price-old">De R$ 80,00</span>
+                                <div class="price-current-wrapper">
+                                    <span class="currency">R$</span>
+                                    <span class="price">14,99</span>
+                                </div>
+                                <span class="price-note">Pagamento Único (Sem Mensalidade)</span>
+                            </div>
+                            <button class="btn btn-primary btn-block btn-lg btn-glow buy-btn" data-pack-id="combo">
+                                <i data-lucide="shopping-cart"></i>
+                                <span>Garantir Tudo com Desconto</span>
+                            </button>
+                            <span class="secure-checkout"><i data-lucide="shield-check"></i> Pagamento Seguro & Imediato</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Individual Products Grid -->
+                <div class="packs-grid">
+                    
+                    <!-- Pack 1 -->
+                    <div class="pack-card glass">
+                        <div class="pack-thumbnail pack-1-bg">
+                            <span class="pack-badge">Classic</span>
+                            <div class="pack-icon-holder"><i data-lucide="crown"></i></div>
+                        </div>
+                        <div class="pack-body">
+                            <h3 class="pack-title">Pack Lifestyle Milionário (Classic)</h3>
+                            <p class="pack-desc">Vídeos ultra luxuosos de mansões, jatos particulares, carros esportivos e viagens paradisíacas. Ideal para canais de motivação, negócios e finanças.<br><br><strong style="color: var(--color-primary-light);">Arquivo de Referência:</strong> PACK LIFESTYLE MILIONÁRIO.zip</p>
+                            <div class="pack-meta">
+                                <span><i data-lucide="file-video"></i> ~250 vídeos</span>
+                                <span><i data-lucide="hard-drive"></i> 608 MB</span>
+                            </div>
+                            <div class="pack-footer">
+                                <div class="pack-price">
+                                    <span class="price-lbl">Apenas</span>
+                                    <span class="price-val">R$ 19,99</span>
+                                </div>
+                                <button class="btn btn-secondary buy-btn" data-pack-id="lifestyle-classic">
+                                    <i data-lucide="shopping-cart"></i>
+                                    <span>Comprar</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pack 2 -->
+                    <div class="pack-card glass">
+                        <div class="pack-thumbnail pack-2-bg">
+                            <span class="pack-badge">Premium</span>
+                            <div class="pack-icon-holder"><i data-lucide="gem"></i></div>
+                        </div>
+                        <div class="pack-body">
+                            <h3 class="pack-title">Pack +2000 Vídeos Lifestyle Milionário</h3>
+                            <p class="pack-desc">A maior e mais completa coleção de lifestyle milionário. Vídeos selecionados de alta resolução com excelente apelo visual e estética cinemática moderna.<br><br><strong style="color: var(--color-primary-light);">Arquivo de Referência:</strong> Pack com + de 2000 Vídeos lifestyle Milionário.zip</p>
+                            <div class="pack-meta">
+                                <span><i data-lucide="file-video"></i> +2.000 vídeos</span>
+                                <span><i data-lucide="hard-drive"></i> 1.59 GB</span>
+                            </div>
+                            <div class="pack-footer">
+                                <div class="pack-price">
+                                    <span class="price-lbl">Apenas</span>
+                                    <span class="price-val">R$ 19,99</span>
+                                </div>
+                                <button class="btn btn-secondary buy-btn" data-pack-id="lifestyle-huge">
+                                    <i data-lucide="shopping-cart"></i>
+                                    <span>Comprar</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pack 3 -->
+                    <div class="pack-card glass">
+                        <div class="pack-thumbnail pack-3-bg">
+                            <span class="pack-badge">Cortes Virais</span>
+                            <div class="pack-icon-holder"><i data-lucide="clapperboard"></i></div>
+                        </div>
+                        <div class="pack-body">
+                            <h3 class="pack-title">Pack Filmes e Séries</h3>
+                            <p class="pack-desc">Cenas marcantes e diálogos impactantes de grandes produções (Peaky Blinders, Breaking Bad, etc.). Perfeito para cortes com áudios motivacionais.<br><br><strong style="color: var(--color-primary-light);">Arquivo de Referência:</strong> Pack com Vídeos de Filmes e Séries.zip</p>
+                            <div class="pack-meta">
+                                <span><i data-lucide="file-video"></i> Centenas de cortes</span>
+                                <span><i data-lucide="hard-drive"></i> 2.13 GB</span>
+                            </div>
+                            <div class="pack-footer">
+                                <div class="pack-price">
+                                    <span class="price-lbl">Apenas</span>
+                                    <span class="price-val">R$ 19,99</span>
+                                </div>
+                                <button class="btn btn-secondary buy-btn" data-pack-id="movies-series">
+                                    <i data-lucide="shopping-cart"></i>
+                                    <span>Comprar</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pack 4 -->
+                    <div class="pack-card glass">
+                        <div class="pack-thumbnail pack-4-bg">
+                            <span class="pack-badge">Retenção Extrema</span>
+                            <div class="pack-icon-holder"><i data-lucide="sparkles"></i></div>
+                        </div>
+                        <div class="pack-body">
+                            <h3 class="pack-title">Pack Vídeos de Fundo Lifestyle</h3>
+                            <p class="pack-desc">Vídeos satisfatórios, paisagens relaxantes e dinâmicas de alta qualidade. Excelente para fundos de canais de curiosidades, histórias e narrações.<br><br><strong style="color: var(--color-primary-light);">Arquivo de Referência:</strong> Vídeos de Fundo Lifestyle.zip</p>
+                            <div class="pack-meta">
+                                <span><i data-lucide="file-video"></i> ~300 vídeos</span>
+                                <span><i data-lucide="hard-drive"></i> 452 MB</span>
+                            </div>
+                            <div class="pack-footer">
+                                <div class="pack-price">
+                                    <span class="price-lbl">Apenas</span>
+                                    <span class="price-val">R$ 19,99</span>
+                                </div>
+                                <button class="btn btn-secondary buy-btn" data-pack-id="background-satisfying">
+                                    <i data-lucide="shopping-cart"></i>
+                                    <span>Comprar</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Preview Gallery Section -->
+        <section class="video-gallery-section" id="demonstracao">
+            <div class="container">
+                <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+                    <span class="section-tag" style="background: rgba(212, 175, 55, 0.1); color: var(--color-primary); padding: 0.5rem 1rem; border-radius: 99px; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;">
+                        <i data-lucide="play-circle"></i>
+                        Amostra Real dos Vídeos
+                    </span>
+                    <h2 class="section-title" style="font-size: 2.25rem; font-weight: 800; margin-bottom: 0.75rem;">Assista à Qualidade dos Vídeos</h2>
+                    <p class="section-subtitle" style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto; line-height: 1.6;">
+                        Veja uma amostra real dos vídeos que você receberá nos packs. Todos os arquivos vêm em altíssima resolução, sem marcas d'água e prontos para postar.
+                    </p>
+                </div>
+
+                <div class="video-grid">
+                    <div class="video-item-card">
+                        <div class="video-wrapper">
+                            <video src="./preview_videos/preview1.mp4" loop muted autoplay playsinline></video>
+                            <button class="video-audio-btn" aria-label="Ativar som"><i data-lucide="volume-x"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-item-card">
+                        <div class="video-wrapper">
+                            <video src="./preview_videos/preview2.mp4" loop muted autoplay playsinline></video>
+                            <button class="video-audio-btn" aria-label="Ativar som"><i data-lucide="volume-x"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-item-card">
+                        <div class="video-wrapper">
+                            <video src="./preview_videos/preview3.mp4" loop muted autoplay playsinline></video>
+                            <button class="video-audio-btn" aria-label="Ativar som"><i data-lucide="volume-x"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-item-card">
+                        <div class="video-wrapper">
+                            <video src="./preview_videos/preview4.mp4" loop muted autoplay playsinline></video>
+                            <button class="video-audio-btn" aria-label="Ativar som"><i data-lucide="volume-x"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-item-card">
+                        <div class="video-wrapper">
+                            <video src="./preview_videos/preview5.mp4" loop muted autoplay playsinline></video>
+                            <button class="video-audio-btn" aria-label="Ativar som"><i data-lucide="volume-x"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-item-card">
+                        <div class="video-wrapper">
+                            <video src="./preview_videos/preview6.mp4" loop muted autoplay playsinline></video>
+                            <button class="video-audio-btn" aria-label="Ativar som"><i data-lucide="volume-x"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Badges Section -->
+        <section class="trust-badges-section">
+            <div class="container">
+                <div class="badges-grid">
+                    <div class="badge-card glass">
+                        <div class="badge-icon-wrapper">
+                            <i data-lucide="infinity"></i>
+                        </div>
+                        <h3>Acesso Vitalício</h3>
+                        <p>Pague uma única vez e tenha acesso permanente. Faça o download quando quiser e receba futuras atualizações grátis.</p>
+                    </div>
+                    <div class="badge-card glass">
+                        <div class="badge-icon-wrapper">
+                            <i data-lucide="zap"></i>
+                        </div>
+                        <h3>Entrega Instantânea</h3>
+                        <p>Sem espera! O link de download é liberado na tela do site imediatamente e enviado para o seu e-mail após o Pix.</p>
+                    </div>
+                    <div class="badge-card glass">
+                        <div class="badge-icon-wrapper">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+                        <h3>Satisfação Garantida</h3>
+                        <p>Garantia incondicional de 7 dias. Se por qualquer motivo você não gostar dos vídeos, devolvemos 100% do seu dinheiro.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROI Calculator Section -->
+        <section class="roi-calculator-section" id="calculadora-lucro">
+            <div class="container">
+                <div class="section-header" style="text-align: center; margin-bottom: 3rem;">
+                    <span class="section-tag" style="background: rgba(212, 175, 55, 0.1); color: var(--color-primary); padding: 0.5rem 1rem; border-radius: 99px; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;">
+                        <i data-lucide="calculator"></i>
+                        Simulador de Lucro
+                    </span>
+                    <h2 class="section-title" style="font-size: 2.25rem; font-weight: 800; margin-bottom: 0.75rem;">Simule Seus Resultados</h2>
+                    <p class="section-subtitle" style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto; line-height: 1.6;">
+                        Arraste os seletores abaixo para calcular a economia de tempo, dinheiro e o potencial de ganho estimado com monetização.
+                    </p>
+                </div>
+
+                <div class="roi-container glass">
+                    <div class="roi-inputs">
+                        <div class="roi-input-group">
+                            <div class="roi-input-header">
+                                <label for="roi-videos-week">Vídeos postados por semana</label>
+                                <span class="roi-value-display" id="val-videos-week">7</span>
+                            </div>
+                            <input type="range" id="roi-videos-week" min="1" max="14" value="7">
+                            <div class="range-labels">
+                                <span>1 vídeo</span>
+                                <span>14 vídeos</span>
+                            </div>
+                        </div>
+
+                        <div class="roi-input-group">
+                            <div class="roi-input-header">
+                                <label for="roi-views-video">Visualizações médias por vídeo</label>
+                                <span class="roi-value-display" id="val-views-video">15.000</span>
+                            </div>
+                            <input type="range" id="roi-views-video" min="1000" max="100000" step="1000" value="15000">
+                            <div class="range-labels">
+                                <span>1 mil</span>
+                                <span>100 mil</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="roi-outputs">
+                        <div class="roi-output-card">
+                            <div class="roi-output-icon"><i data-lucide="clock"></i></div>
+                            <div class="roi-output-info">
+                                <span>Tempo Economizado</span>
+                                <h3 id="roi-result-time">21 horas</h3>
+                                <p>Por semana (3h por vídeo)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="roi-output-card">
+                            <div class="roi-output-icon"><i data-lucide="banknote"></i></div>
+                            <div class="roi-output-info">
+                                <span>Custo de Edição Poupado</span>
+                                <h3 id="roi-result-cash">R$ 210,00</h3>
+                                <p>Sem pagar editor (R$ 30/vídeo)</p>
+                            </div>
+                        </div>
+
+                        <div class="roi-output-card highlighted">
+                            <div class="roi-output-icon"><i data-lucide="trending-up"></i></div>
+                            <div class="roi-output-info">
+                                <span>Potencial de Monetização</span>
+                                <h3 id="roi-result-income">R$ 525,00</h3>
+                                <p>Estimado/mês (AdSense/Afiliados)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preview Section -->
+        <section class="preview-section">
+            <div class="container">
+                <div class="preview-card glass">
+                    <div class="preview-content">
+                        <span class="preview-badge"><i data-lucide="eye"></i> Preview</span>
+                        <h2 class="preview-title">Dê um UP no seu engajamento em segundos</h2>
+                        <p class="preview-text">
+                            Esses vídeos são projetados milimetricamente para prender a atenção do usuário nos primeiros 3 segundos. Isso força o algoritmo do TikTok, Reels e Shorts a distribuir seus posts para milhões de pessoas.
+                        </p>
+                        <div class="bullets">
+                            <div class="bullet-item">
+                                <div class="bullet-icon"><i data-lucide="zap"></i></div>
+                                <div>
+                                    <h4>Vídeos 100% Organizados</h4>
+                                    <p>Pastas limpas e fáceis de navegar.</p>
+                                </div>
+                            </div>
+                            <div class="bullet-item">
+                                <div class="bullet-icon"><i data-lucide="smartphone"></i></div>
+                                <div>
+                                    <h4>Formato Vertical (9:16)</h4>
+                                    <p>Já cortados e prontos para telas mobile.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="preview-media">
+                        <!-- Imagem dinâmica simulando o editor de vídeo mobile com as faixas de vídeo virais -->
+                        <div class="mobile-frame">
+                            <div class="screen-content">
+                                <div class="edit-overlay">
+                                    <div class="editor-track-item">
+                                        <div class="track-thumb"><i data-lucide="video" class="track-icon"></i></div>
+                                        <div class="track-bar"></div>
+                                    </div>
+                                    <div class="editor-track-item audio">
+                                        <div class="track-thumb"><i data-lucide="music" class="track-icon"></i></div>
+                                        <div class="track-bar"></div>
+                                    </div>
+                                </div>
+                                <div class="editor-preview-text">Retenção de 84%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section id="beneficios" class="benefits-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Por que Nossos Packs são Perfeitos para Você?</h2>
+                    <p class="section-subtitle">Tudo o que você precisa para criar canais de sucesso sem precisar gravar nenhuma cena.</p>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-card glass">
+                        <div class="benefit-icon"><i data-lucide="clock"></i></div>
+                        <h3>Economize Dias de Trabalho</h3>
+                        <p>Esqueça a busca infinita no Pinterest ou YouTube por materiais em baixa qualidade. Nós filtramos e organizamos o melhor conteúdo.</p>
+                    </div>
+                    <div class="benefit-card glass">
+                        <div class="benefit-icon"><i data-lucide="shield-alert"></i></div>
+                        <h3>Zero Riscos de Direitos</h3>
+                        <p>Nossos vídeos são livres de copyright para uso em redes sociais. Crie perfis monetizados sem medo de penalidades ou avisos.</p>
+                    </div>
+                    <div class="benefit-card glass">
+                        <div class="benefit-icon"><i data-lucide="trending-up"></i></div>
+                        <h3>Testado para Retenção</h3>
+                        <p>Cores vibrantes, cortes precisos e cenários cinematográficos que retêm o olhar das pessoas que estão rodando o feed.</p>
+                    </div>
+                    <div class="benefit-card glass">
+                        <div class="benefit-icon"><i data-lucide="folder-open"></i></div>
+                        <h3>Organização Impecável</h3>
+                        <p>Faça o download do arquivo `.zip` e tenha acesso imediato a arquivos categorizados. Ideal para carregar no Canva, CapCut ou Premiere.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials (Social Proof) -->
+        <section id="depoimentos" class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Quem Já Comprou Recomenda</h2>
+                    <p class="section-subtitle">Veja os resultados reais de criadores que saíram do zero usando nossos materiais.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <!-- Depoimento 1 (Lucas) -->
+                    <div class="whatsapp-chat-card">
+                        <div class="chat-header">
+                            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=80&fit=crop&q=80" alt="Lucas Silva" class="chat-avatar">
+                            <div class="chat-user-info">
+                                <h4 class="chat-user-name">Lucas Silva</h4>
+                                <span class="chat-user-status">Online</span>
+                            </div>
+                            <div class="chat-header-actions">
+                                <i data-lucide="phone"></i>
+                                <i data-lucide="video"></i>
+                                <i data-lucide="more-vertical"></i>
+                            </div>
+                        </div>
+                        <div class="chat-body">
+                            <div class="chat-message msg-received">
+                                <div class="message-content">
+                                    Cara, comprei aquele pack de Lifestyle Milionário para o meu canal de motivação no TikTok.
+                                </div>
+                                <span class="message-time">14:32</span>
+                            </div>
+                            <div class="chat-message msg-received">
+                                <div class="message-content">
+                                    Em menos de 2 semanas, o terceiro vídeo usando o material bateu 1.2M de views! Consegui a monetização muito rápido. Recomendo demais! 🔥
+                                </div>
+                                <span class="message-time">14:33</span>
+                            </div>
+                            <div class="chat-message msg-sent">
+                                <div class="message-content">
+                                    Que resultado absurdo, Lucas! 🚀 Fico feliz demais em ver seu canal explodindo assim. Pra cima!
+                                </div>
+                                <div class="message-meta">
+                                    <span class="message-time">14:35</span>
+                                    <i data-lucide="check-check" class="check-blue"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Depoimento 2 (Karina) -->
+                    <div class="whatsapp-chat-card">
+                        <div class="chat-header">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&fit=crop&q=80" alt="Karina Costa" class="chat-avatar">
+                            <div class="chat-user-info">
+                                <h4 class="chat-user-name">Karina Costa</h4>
+                                <span class="chat-user-status">Online</span>
+                            </div>
+                            <div class="chat-header-actions">
+                                <i data-lucide="phone"></i>
+                                <i data-lucide="video"></i>
+                                <i data-lucide="more-vertical"></i>
+                            </div>
+                        </div>
+                        <div class="chat-body">
+                            <div class="chat-message msg-received">
+                                <div class="message-content">
+                                    Passando para agradecer pelos vídeos de lifestyle e finanças! Consegui a monetização no Reels e no TikTok em menos de 3 semanas.
+                                </div>
+                                <span class="message-time">10:15</span>
+                            </div>
+                            <div class="chat-message msg-received">
+                                <div class="message-content">
+                                    As imagens de jatos, mansões e dinheiro têm uma retenção absurda! Meus seguidores comentam muito.
+                                </div>
+                                <span class="message-time">10:16</span>
+                            </div>
+                            <div class="chat-message msg-sent">
+                                <div class="message-content">
+                                    Nossa, que notícia maravilhosa, Karina! 💎 Esses vídeos foram feitos focando em retenção alta. Parabéns pelo perfil!
+                                </div>
+                                <div class="message-meta">
+                                    <span class="message-time">10:18</span>
+                                    <i data-lucide="check-check" class="check-blue"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Depoimento 3 (Bruno) -->
+                    <div class="whatsapp-chat-card">
+                        <div class="chat-header">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&fit=crop&q=80" alt="Bruno Souza" class="chat-avatar">
+                            <div class="chat-user-info">
+                                <h4 class="chat-user-name">Bruno Souza</h4>
+                                <span class="chat-user-status">Online</span>
+                            </div>
+                            <div class="chat-header-actions">
+                                <i data-lucide="phone"></i>
+                                <i data-lucide="video"></i>
+                                <i data-lucide="more-vertical"></i>
+                            </div>
+                        </div>
+                        <div class="chat-body">
+                            <div class="chat-message msg-received">
+                                <div class="message-content">
+                                    Fala pessoal, o pack de filmes e séries me salvou demais aqui!
+                                </div>
+                                <span class="message-time">19:42</span>
+                            </div>
+                            <div class="chat-message msg-received">
+                                <div class="message-content">
+                                    As cenas já vêm limpas, sem legenda e em qualidade excelente. Os 20 reais que paguei se pagaram nas primeiras horas com o canal no ar!
+                                </div>
+                                <span class="message-time">19:43</span>
+                            </div>
+                            <div class="chat-message msg-sent">
+                                <div class="message-content">
+                                    Sensacional, Bruno! Poupa muito tempo de edição de cortes né? Valeu pelo feedback, tamo junto! 🎬
+                                </div>
+                                <div class="message-meta">
+                                    <span class="message-time">19:45</span>
+                                    <i data-lucide="check-check" class="check-blue"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Depoimento 4 (Thiago) -->
+                    <div class="whatsapp-chat-card">
+                        <div class="chat-header">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&fit=crop&q=80" alt="Thiago M." class="chat-avatar">
+                            <div class="chat-user-info">
+                                <h4 class="chat-user-name">Thiago M.</h4>
+                                <span class="chat-user-status">Online</span>
+                            </div>
+                            <div class="chat-header-actions">
+                                <i data-lucide="phone"></i>
+                                <i data-lucide="video"></i>
+                                <i data-lucide="more-vertical"></i>
+                            </div>
+                        </div>
+                        <div class="chat-body">
+                            <div class="chat-message msg-received">
+                                <div class="message-content">
+                                    Mano, peguei o combo completo e foi a melhor escolha que fiz.
+                                </div>
+                                <span class="message-time">11:05</span>
+                            </div>
+                            <div class="chat-message msg-received">
+                                <div class="message-content">
+                                    Tô usando os vídeos satisfatórios de fundo com voz de IA por cima para contar histórias do Reddit. Já bati 30k seguidores no Insta!
+                                </div>
+                                <span class="message-time">11:06</span>
+                            </div>
+                            <div class="chat-message msg-sent">
+                                <div class="message-content">
+                                    Caraca Thiago! 30k já? 🔥 Esse modelo de vídeos do Reddit viraliza muito rápido mesmo. Parabéns pela consistência!
+                                </div>
+                                <div class="message-meta">
+                                    <span class="message-time">11:08</span>
+                                    <i data-lucide="check-check" class="check-blue"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Perguntas Frequentes</h2>
+                    <p class="section-subtitle">Tem alguma dúvida? Esclarecemos tudo para você.</p>
+                </div>
+                <div class="faq-accordion">
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Como eu recebo o acesso aos vídeos?</span>
+                            <i data-lucide="chevron-down" class="faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>O envio é 100% automático. Assim que o pagamento pelo PIX for confirmado, os botões de download dos arquivos `.zip` serão liberados na hora nesta mesma tela de checkout.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Os vídeos possuem marca d'água?</span>
+                            <i data-lucide="chevron-down" class="faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Não. Todos os vídeos são totalmente limpos, sem marcas d'água, sem textos sobrepostos e prontos para você adicionar suas próprias edições, legendas e logotipos.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Posso usar no celular?</span>
+                            <i data-lucide="chevron-down" class="faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sim! Os arquivos vêm em formato `.zip`. Você pode extrair e usar diretamente no seu celular (utilizando aplicativos como CapCut, InShot, Canva) ou no computador (Premiere, After Effects, DaVinci).</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>O pagamento é mensal ou único?</span>
+                            <i data-lucide="chevron-down" class="faq-chevron"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>O pagamento é único. Você paga uma única vez (R$ 20 por pack individual ou R$ 14,99 pelo combo) e tem acesso vitalício a todos os arquivos baixados, sem nenhuma cobrança recorrente.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <a href="#" class="logo-link" aria-label="Voltar ao topo">
+                        <img src="./imagens/logo_atualizada.png" alt="ViralPacks Logo" class="logo-img footer-logo">
+                    </a>
+                </div>
+                <p class="footer-desc">Acelerando o crescimento de perfis digitais com conteúdo premium pronto para engajar e monetizar.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <a href="#packs">Packs</a>
+                <a href="#beneficios">Benefícios</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <div class="footer-security">
+                <h4>Compra 100% Segura</h4>
+                <div class="security-badges">
+                    <span class="badge"><i data-lucide="shield-check"></i> SSL Criptografado</span>
+                    <span class="badge"><i data-lucide="credit-card"></i> Pix Automático</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 ViralPacks. Todos os direitos reservados. Este site é um demonstrativo de alta conversão.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CHECKOUT MODAL SYSTEM -->
+    <div class="modal-backdrop" id="checkout-modal">
+        <div class="modal-card glass">
+            <button class="modal-close" id="modal-close">
+                <i data-lucide="x"></i>
+            </button>
+            
+            <div class="modal-header-progress">
+                <div class="progress-step active" id="p-step-1">1. Dados</div>
+                <div class="progress-line" id="p-line-1"></div>
+                <div class="progress-step" id="p-step-2">2. Pagamento</div>
+                <div class="progress-line" id="p-line-2"></div>
+                <div class="progress-step" id="p-step-3">3. Acesso</div>
+            </div>
+
+            <!-- STEP 1: CONTACT DATA -->
+            <div class="modal-step-content active" id="step-content-1">
+                <h3 class="step-title">Insira Seus Dados de Acesso</h3>
+                <p class="step-subtitle">Os dados abaixo serão associados à sua compra para liberação e envio dos arquivos.</p>
+                <form id="form-checkout-data">
+                    <div class="form-group">
+                        <label for="c-name">Nome Completo</label>
+                        <div class="input-wrapper">
+                            <i data-lucide="user" class="input-icon"></i>
+                            <input type="text" id="c-name" placeholder="Ex: João Silva" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="c-email">E-mail para Acesso</label>
+                        <div class="input-wrapper">
+                            <i data-lucide="mail" class="input-icon"></i>
+                            <input type="email" id="c-email" placeholder="Ex: joao@email.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="c-phone">WhatsApp (com DDD)</label>
+                        <div class="input-wrapper">
+                            <i data-lucide="phone" class="input-icon"></i>
+                            <input type="tel" id="c-phone" placeholder="Ex: (11) 99999-9999" required>
+                        </div>
+                    </div>
+                    
+                    <div class="order-summary-box">
+                        <div class="summary-row">
+                            <span id="summary-product-name">Pack Selecionado</span>
+                            <span class="summary-price" id="summary-product-price">R$ 0,00</span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block btn-lg">
+                        <span>Ir para o Pagamento</span>
+                        <i data-lucide="credit-card"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- STEP 2: PAYMENT METHOD -->
+            <div class="modal-step-content" id="step-content-2">
+                <h3 class="step-title">Pagamento via PIX Imediato</h3>
+
+                <!-- PIX PAY SCREEN -->
+                <div class="payment-screen active" id="screen-pix">
+                    <p class="pix-instructions">Escaneie o QR Code abaixo no app do seu banco ou copie e cole a chave Pix para aprovação automática imediata.</p>
+                    
+                    <div class="pix-qr-container">
+                        <div class="qr-code-image-container" style="background-color: white; padding: 12px; border-radius: 12px; display: inline-block; box-shadow: var(--shadow-sm); border: 2px solid var(--color-border); margin: 0 auto 1rem auto;">
+                            <img id="pix-qr-img" src="" alt="QR Code Pix" style="width: 180px; height: 180px; display: block; border-radius: 4px;">
+                        </div>
+                        <div class="pix-timer">
+                            <i data-lucide="clock"></i>
+                            <span>O Pix expira em <strong id="pix-timer-count">10:00</strong></span>
+                        </div>
+                    </div>
+
+                    <div class="pix-copy-box">
+                        <label for="pix-key-val">Código Pix Copia e Cola</label>
+                        <div class="copy-input-row">
+                            <input type="text" id="pix-key-val" value="00020101021226830014br.gov.bcb.pix2561qrcode.owem.com.br/v2/qr/cob/5641f75384f44fe0b1e815be2bd143975204000053039865802BR5924OAKMONT ENTERPRISES LTDA6009SAO PAULO62070503***6304898D" readonly>
+                            <button class="btn btn-secondary" id="btn-copy-pix">
+                                <i data-lucide="copy"></i>
+                                <span>Copiar</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-block btn-lg btn-glow" id="btn-confirm-pix">
+                        <span>Confirmar Pagamento Realizado</span>
+                        <i data-lucide="shield-check"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- STEP 3: DOWNLOADS DELIVERY -->
+            <div class="modal-step-content" id="step-content-3">
+                <div class="success-header">
+                    <div class="success-icon-wrapper">
+                        <i data-lucide="party-popper" class="success-icon animate-bounce"></i>
+                    </div>
+                    <h3 class="step-title">Pagamento Confirmado!</h3>
+                    <p class="step-subtitle">Obrigado por sua compra, <strong id="buyer-name-display">Cliente</strong>. Seus arquivos de vídeo já foram liberados para download abaixo.</p>
+                </div>
+
+                <div class="download-list-box">
+                    <h4 class="download-box-title">Seus Downloads Liberados:</h4>
+                    <div id="downloads-container">
+                        <!-- Will be dynamically populated with purchased pack downloads -->
+                    </div>
+                </div>
+
+                <div class="modal-note-delivery">
+                    <i data-lucide="info"></i>
+                    <p>Enviamos uma cópia destes links e instruções para o e-mail: <strong id="buyer-email-display">seu-email@provedor.com</strong></p>
+                </div>
+                
+                <button class="btn btn-secondary btn-block" id="btn-close-success">
+                    <span>Voltar para a Página Inicial</span>
+                </button>
+            </div>
+
+            <!-- Loading overlay inside modal for transitions -->
+            <div class="modal-loading-overlay" id="modal-loading">
+                <div class="spinner"></div>
+                <p id="loading-text">Processando sua transação...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Sticky Buy Button -->
+    <div id="mobile-sticky-cta" class="mobile-sticky-cta">
+        <div class="mobile-sticky-inner">
+            <div class="mobile-sticky-price">
+                <span class="mobile-price-lbl">Mega Combo Premium</span>
+                <span class="mobile-price-val">R$ 14,99</span>
+            </div>
+            <button class="btn btn-primary buy-btn" data-pack-id="combo">
+                <span>Garantir Acesso</span>
+                <i data-lucide="shopping-cart"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Sales notifications container -->
+    <div id="sales-notifications-container"></div>
+
+    <!-- JS Link -->
+    <script src="app.js"></script>
+</body>
+</html>
