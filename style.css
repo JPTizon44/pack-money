@@ -599,7 +599,7 @@ img, svg {
     height: 380px;
     width: 100%;
     background: linear-gradient(135deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.4) 100%), 
-                url('./imagens/Pack +2000 Vídeos Lifestyle Milionário.png');
+                url('./imagens/pack_2000_videos_lifestyle_milionario.png');
     background-blend-mode: overlay;
     background-size: cover;
     background-position: center;
@@ -1037,28 +1037,28 @@ section {
 /* Backgrounds representing each pack folder dynamically */
 .pack-1-bg {
     background: linear-gradient(135deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%),
-                url('./imagens/Pack Lifestyle Milionário (Classic).png');
+                url('./imagens/pack_lifestyle_milionario_classic.png');
     background-size: cover;
     background-position: center;
 }
 
 .pack-2-bg {
     background: linear-gradient(135deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%),
-                url('./imagens/Pack +2000 Vídeos Lifestyle Milionário.png');
+                url('./imagens/pack_2000_videos_lifestyle_milionario.png');
     background-size: cover;
     background-position: center;
 }
 
 .pack-3-bg {
     background: linear-gradient(135deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%),
-                url('./imagens/Pack Filmes e Séries.png');
+                url('./imagens/pack_filmes_series.png');
     background-size: cover;
     background-position: center;
 }
 
 .pack-4-bg {
     background: linear-gradient(135deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%),
-                url('./imagens/Pack Vídeos de Fundo Lifestyle.png');
+                url('./imagens/pack_videos_fundo_lifestyle.png');
     background-size: cover;
     background-position: top;
 }
@@ -1244,7 +1244,7 @@ section {
 .screen-content {
     height: 100%;
     background: linear-gradient(0deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.2) 60%, rgba(0,0,0,0.7) 100%),
-                url('./imagens/Pack Lifestyle Milionário (Classic).png');
+                url('./imagens/pack_lifestyle_milionario_classic.png');
     background-size: cover;
     background-position: center;
     display: flex;
