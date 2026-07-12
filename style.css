@@ -2238,6 +2238,20 @@ section {
         gap: 2rem;
     }
     
+    .combo-card-featured {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .combo-badge {
+        position: relative;
+        top: auto;
+        right: auto;
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        width: fit-content;
+    }
+    
     .preview-card {
         grid-template-columns: 1fr;
         padding: 3rem;
