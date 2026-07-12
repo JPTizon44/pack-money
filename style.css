@@ -2264,6 +2264,10 @@ section {
     
     .navbar-logo {
         height: 75px; /* Mantém a logo grande no mobile, permitindo transbordar */
+        align-self: flex-start;
+        margin-top: 5px; /* Garante que não encoste no topo da barra */
+        margin-bottom: -20px; /* Transborda para baixo */
+        transform: none; /* Remove a transformação do desktop */
     }
     
     .nav-menu, .nav-cta {
